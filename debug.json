@@ -1,0 +1,110 @@
+{
+    "users": [
+        {
+            "id": 1,
+            "email": "admin@mit.edu",
+            "role": "admin"
+        },
+        {
+            "id": 2,
+            "email": "driver@mit.edu",
+            "role": "driver"
+        },
+        {
+            "id": 3,
+            "email": "suresh@mit.edu",
+            "role": "driver"
+        },
+        {
+            "id": 4,
+            "email": "vikas@mit.edu",
+            "role": "driver"
+        },
+        {
+            "id": 5,
+            "email": "amit@mit.edu",
+            "role": "driver"
+        },
+        {
+            "id": 6,
+            "email": "manoj@mit.edu",
+            "role": "driver"
+        },
+        {
+            "id": 7,
+            "email": "student@mit.edu",
+            "role": "student"
+        }
+    ],
+    "vehicles": [
+        {
+            "id": 1,
+            "driver_id": 2,
+            "type": "buggy_5s"
+        },
+        {
+            "id": 2,
+            "driver_id": 3,
+            "type": "buggy_7s"
+        },
+        {
+            "id": 3,
+            "driver_id": 4,
+            "type": "buggy_5s"
+        },
+        {
+            "id": 4,
+            "driver_id": 5,
+            "type": "car_dzire"
+        },
+        {
+            "id": 5,
+            "driver_id": 6,
+            "type": "car_xylo"
+        }
+    ],
+    "bookings": [
+        {
+            "id": 1,
+            "user_id": 7,
+            "vehicle_id": 1,
+            "status": "completed"
+        },
+        {
+            "id": 2,
+            "user_id": 7,
+            "vehicle_id": 1,
+            "status": "completed"
+        },
+        {
+            "id": 3,
+            "user_id": 7,
+            "vehicle_id": 2,
+            "status": "completed"
+        },
+        {
+            "id": 4,
+            "user_id": 7,
+            "vehicle_id": 3,
+            "status": "completed"
+        },
+        {
+            "id": 5,
+            "user_id": 7,
+            "vehicle_id": 1,
+            "status": "completed"
+        },
+        {
+            "id": 6,
+            "user_id": 7,
+            "vehicle_id": 1,
+            "status": "completed"
+        },
+        {
+            "id": 7,
+            "user_id": 7,
+            "vehicle_id": 2,
+            "status": "assigned"
+        }
+    ]
+}
